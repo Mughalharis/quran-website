@@ -1,0 +1,24 @@
+<div class="wrapper">
+  <!-- Header -->
+  <header>
+    <h1>Quran Viewer</h1>
+    <div class="theme-toggle">
+      <label class="switch">
+        <input type="checkbox" id="themeSwitch">
+        <span class="slider round"></span>
+      </label>
+      <span id="themeLabel">Dark Mode</span>
+    </div>
+  </header>
+
+  <!-- Surah Navigation -->
+  <section class="surah-nav">
+    <select id="surahSelect" onchange="selectSurah()">
+      <!-- Surah options populated by JS -->
+    </select>
+  </section>
+
+  <!-- Surah Display -->
+  <section id="surahContainer" class="surah-container"></section>
+</div>
+
